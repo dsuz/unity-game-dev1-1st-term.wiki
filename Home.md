@@ -8,7 +8,7 @@
 
 ## 関連ページ
 - [C#（言語）のカリキュラム](https://github.com/dsuz/csharp-2022/wiki)
-- [プログラム演習のカリキュラム](https://github.com/dsuz/programming-exercise-2022/wiki)
+- [C# プログラミング演習のカリキュラム](https://github.com/dsuz/programming-exercise-2022/wiki)
 - [昨年度のカリキュラム](https://github.com/dsuz/unity-game-dev1-1st-term-2021/wiki)
 
 ## 参考資料
