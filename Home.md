@@ -2,9 +2,7 @@
 
 ## 第１ターム
 テーマ：ブロック崩し（物理エンジンを利用したゲーム）
-- [1st-week](http://bboydaisuke.wp.xdomain.jp/2021/04/25/playground/) - Unity Playground で Unity の基本操作を学ぶ
-    - [Playground リファレンス ガイド 1](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-1/)
-    - [Playground リファレンス ガイド 2](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-2/)
+- [1st-week] - Unity Playground で Unity の基本操作を学ぶ
 
 ## 関連ページ
 - [C#（言語）のカリキュラム](https://github.com/dsuz/csharp-2022/wiki)
