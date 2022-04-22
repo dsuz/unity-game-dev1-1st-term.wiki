@@ -2,7 +2,7 @@
 
 ## 第１ターム
 テーマ：ブロック崩し（物理エンジンを利用したゲーム）
-- [1st-week] - Unity Playground で Unity の基本操作を学ぶ
+- [[1st-week]] - Unity Playground で Unity の基本操作を学ぶ
 
 ## 関連ページ
 - [C#（言語）のカリキュラム](https://github.com/dsuz/csharp-2022/wiki)
