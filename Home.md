@@ -21,3 +21,5 @@
   - Unityの教科書
 - リンク
   - [はじめてゲーム開発する前に知っておくべきこと](https://tsubakit1.hateblo.jp/entry/2018/07/30/223410)
+
+[第2ターム）に進む](https://github.com/dsuz/unity-game-dev1-2nd-term-2022/wiki)
