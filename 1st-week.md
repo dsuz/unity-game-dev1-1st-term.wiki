@@ -14,6 +14,7 @@
    3. [Playground リファレンス ガイド 2/2](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-2/)
    4. [Unity + Playground でシューティングゲームを作る](https://www.youtube.com/watch?v=XcAr86kiKyo)
    5. [Unity + Playground で Platformer を作る プレイヤーキャラクター編](https://www.youtube.com/watch?v=xWf8ukm2sWk)
+   6. [Unity + Playground で Platformer を作る 敵キャラクター編](https://www.youtube.com/watch?v=M37APTsNC0g)
 
 # 参考資料
 
