@@ -12,6 +12,8 @@
    1. [Unity Playground を始める](http://bboydaisuke.wp.xdomain.jp/2021/04/25/playground/)
    2. [Playground リファレンス ガイド 1/2](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-1/)
    3. [Playground リファレンス ガイド 2/2](http://bboydaisuke.wp.xdomain.jp/2021/04/26/playground-reference-guide-2/)
+   4. [Unity + Playground でシューティングゲームを作る](https://www.youtube.com/watch?v=XcAr86kiKyo)
+   5. [Unity + Playground で Platformer を作る プレイヤーキャラクター編](https://www.youtube.com/watch?v=xWf8ukm2sWk)
 
 # 参考資料
 
